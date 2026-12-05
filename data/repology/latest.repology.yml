@@ -205,6 +205,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: wtfis
+  visiblename: wtfis
+  version: 0.15.0
+  origversion: null
+  status: newest
+  summary: Passive hostname, domain and IP lookup tool for non-robots
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: wtfis
   visiblename: wtfis
