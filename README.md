@@ -46,12 +46,12 @@ Total: **6,719** lines of code across **93** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 1 | 4 | 2 | 0 | 1 | 4 |
-| last720d | 2024-12-23 | 6 | 21 | 3 | 8 | 6 | 26 |
+| 30d | 2026-11-14 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 1 | 4 | 2 | 0 | 1 | 4 |
+| last720d | 2024-12-24 | 6 | 21 | 3 | 8 | 6 | 26 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for wtfis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:52:36Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:49:54Z._
