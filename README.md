@@ -46,21 +46,12 @@ Total: **6,719** lines of code across **93** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 1 | 4 | 2 | 0 | 1 | 4 |
-| last720d | 2025-01-01 | 6 | 21 | 3 | 8 | 6 | 26 |
-
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/wtfis). **7** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.15.0` | ✅ latest |
-| Nix unstable | `0.15.0` | ✅ latest |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 1 | 4 | 2 | 0 | 1 | 4 |
+| last720d | 2025-01-02 | 6 | 21 | 3 | 8 | 6 | 26 |
 
 ## Improve this data
 
@@ -71,4 +62,4 @@ Install metadata for wtfis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:56:48Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:26:07Z._
